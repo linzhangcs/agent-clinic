@@ -1,14 +1,46 @@
 {
   "name": "agentclinic",
   "version": "1.0.0",
-  "description": "",
-  "main": "dist/index.js",
+  "description": "A reliable, accessible clinic experience for AI agents and clinic staff.",
+  "engines": {
+    "node": "24.x",
+    "npm": ">=11"
+  },
   "scripts": {
-    "build": "tsc"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint . --max-warnings=0",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:e2e": "playwright test"
   },
-  "dependencies": {},
+  "private": true,
+  "dependencies": {
+    "next": "^16.2.9",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
   "devDependencies": {
-    "typescript": "^5.5.3"
+    "@playwright/test": "^1.61.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@types/node": "^26.0.1",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^16.2.9",
+    "jsdom": "^29.1.1",
+    "prettier": "^3.8.5",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.9"
   },
-  "private": true
+  "overrides": {
+    "next": {
+      "postcss": "^8.5.10"
+    }
+  }
 }
