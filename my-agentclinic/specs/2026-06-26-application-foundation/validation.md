@@ -21,11 +21,13 @@ All commands must exit successfully without ignored errors, warnings treated as 
 ## Application checks
 
 1. `npm run dev` starts the application using the documented local URL.
-2. The landing page renders an `AgentClinic` level-one heading and a concise description of the product's purpose.
-3. The page remains readable without horizontal scrolling at narrow and desktop viewport sizes.
-4. Heading order and landmark structure are semantic, interactive elements are keyboard reachable, and keyboard focus is visible.
-5. The Playwright smoke test observes no unexpected browser console errors while loading the page.
-6. `npm run start` serves the application after `npm run build`.
+2. The `/` home page renders an `AgentClinic` level-one heading, explains the product's purpose, and identifies AI agents and clinic staff as its intended users.
+3. The home page does not present navigation or controls for agent intake, ailments, therapies, appointments, or dashboards.
+4. The page remains readable without horizontal scrolling at narrow and desktop viewport sizes.
+5. The page has one semantic `main` region and one `h1`; any interactive elements are keyboard reachable with visible focus.
+6. Unit tests verify the home page's heading, purpose, and audience content.
+7. The Playwright smoke test verifies the home page at narrow and desktop viewport widths and observes no unexpected browser console errors.
+8. `npm run start` serves the application after `npm run build`.
 
 ## Documentation checks
 
@@ -36,7 +38,7 @@ All commands must exit successfully without ignored errors, warnings treated as 
 ## Scope checks
 
 - The implementation follows `specs/mission.md` and `specs/tech-stack.md`.
-- No navigation shell, clinic workflow, data model, persistence layer, authentication, or deployment provider is introduced.
+- The home page remains minimal: no navigation shell, clinic workflow, data model, persistence layer, authentication, or deployment provider is introduced.
 - No secrets, generated dependency directories, test reports, or local environment files are committed.
 
 ## Merge decision

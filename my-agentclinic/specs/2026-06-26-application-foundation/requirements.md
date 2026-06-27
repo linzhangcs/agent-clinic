@@ -2,7 +2,7 @@
 
 ## Context
 
-This feature implements Phase 1 of the AgentClinic roadmap. The repository currently contains a bare TypeScript entry point; it does not yet provide a web application, development quality gates, automated tests, or a documented local workflow.
+This feature implements Phase 1 of the AgentClinic roadmap. The repository currently contains a bare TypeScript entry point; it does not yet provide a web application, home page, development quality gates, automated tests, or a documented local workflow.
 
 The implementation must follow the project [mission](../mission.md) and [technology stack](../tech-stack.md). In particular, the result must be a reliable, demo-ready, accessible full-stack Next.js baseline that future phases can extend without replacing its foundations.
 
@@ -11,9 +11,14 @@ The implementation must follow the project [mission](../mission.md) and [technol
 ### Application baseline
 
 - Replace the placeholder TypeScript program with a Next.js application using the App Router, React, and strict TypeScript.
-- Provide a runnable landing page that identifies AgentClinic and briefly explains its purpose.
-- Use semantic page structure, readable contrast, visible keyboard focus, and responsive behavior suitable for current stable modern browsers.
-- Keep the page intentionally small; it establishes that the application runs but does not implement the shared application shell.
+
+### Minimal home page
+
+- Provide the `/` route as a runnable home page that identifies AgentClinic and explains that it helps AI agents get relief from the humans they support.
+- Identify AI agents and clinic staff as the product's intended users without presenting controls for workflows that belong to later roadmap phases.
+- Use a single semantic `main` region, one `h1`, a concise supporting content hierarchy, readable contrast, visible keyboard focus, and responsive behavior suitable for current stable modern browsers.
+- Remain readable without horizontal scrolling at narrow and desktop viewport widths.
+- Keep the page intentionally small; it proves the application runs and communicates the premise but does not implement the Phase 2 navigation shell, reusable visual primitives, or full design system.
 
 ### Developer workflow
 
@@ -34,7 +39,7 @@ The implementation must follow the project [mission](../mission.md) and [technol
 
 - Use current compatible stable releases of Next.js, React, and the selected development tools; the lockfile records the resolved versions.
 - Prefer Server Components and server rendering. Client Components are allowed only when browser interaction requires them.
-- The initial automated checks cover the landing page and toolchain rather than speculative domain behavior.
+- The initial automated checks cover the home page and toolchain rather than speculative domain behavior.
 - The browser smoke test must use accessibility-oriented selectors and fail on unexpected browser console errors.
 
 ## Out of scope
@@ -46,4 +51,4 @@ The implementation must follow the project [mission](../mission.md) and [technol
 
 ## Completion criteria
 
-This feature is complete when a new contributor can install dependencies, start AgentClinic locally, view the landing page, run every required quality check, build the production application, and execute the browser smoke test using only the documented workflow.
+This feature is complete when a new contributor can install dependencies, start AgentClinic locally, view the home page with its purpose and intended users, run every required quality check, build the production application, and execute the browser smoke test using only the documented workflow.
