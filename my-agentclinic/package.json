@@ -16,7 +16,8 @@
     "format:check": "prettier --check .",
     "test": "vitest",
     "test:run": "vitest run",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "visual:capture": "node scripts/visual-history.mts"
   },
   "private": true,
   "dependencies": {

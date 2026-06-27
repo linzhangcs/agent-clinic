@@ -24,6 +24,7 @@ The persistence technology will be selected when the roadmap reaches persistent 
 - Store environment-specific values in environment variables and never commit secrets.
 - Require formatting, linting, type checking, and automated tests in the normal development workflow.
 - Test domain behavior with unit tests and critical user journeys with browser-level tests.
+- At the completion of each roadmap phase, capture and commit deterministic desktop and narrow-viewport screenshots of meaningful application states to preserve a visual development history.
 
 ## Decision criteria
 

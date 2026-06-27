@@ -53,6 +53,28 @@ Then run the browser smoke tests, which start the local application automaticall
 npm run test:e2e
 ```
 
+## Visual history
+
+After completing and committing a roadmap phase, capture its representative desktop
+and narrow views:
+
+```sh
+npm run visual:capture -- 02
+```
+
+The two-digit phase number creates a curated archive under
+`docs/visual-history/phase-02`. Capturing an existing phase fails by default to
+protect its historical record. To intentionally replace that phase after correcting
+the same implementation, use:
+
+```sh
+npm run visual:capture -- 02 --update
+```
+
+Update the [visual-history index](docs/visual-history/README.md) with a short summary
+and links to the new captures. Add meaningful routes and deterministic application
+states to `visual-history/capture.spec.ts` as later phases expand the interface.
+
 ## Production build
 
 Build and serve the production application:

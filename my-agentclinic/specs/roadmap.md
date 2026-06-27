@@ -1,6 +1,6 @@
 # AgentClinic Roadmap
 
-Work proceeds in small, independently testable phases. Every phase must leave the application runnable and must include tests for the behavior it introduces.
+Work proceeds in small, independently testable phases. Every phase must leave the application runnable, include tests for the behavior it introduces, and add representative desktop and narrow-viewport screenshots to the visual history.
 
 ## Phase 1: Application foundation
 

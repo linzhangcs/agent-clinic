@@ -35,6 +35,12 @@ All commands must exit successfully without ignored errors, warnings treated as 
 2. The documented commands cover clean installation, development, formatting, linting, type checking, unit tests, browser tests, production build, and production start.
 3. Playwright's one-time browser installation requirement is stated explicitly.
 
+## Visual history checks
+
+1. The visual-history index describes the Phase 1 application foundation.
+2. The Phase 1 archive includes deterministic home-page captures at desktop and narrow viewport widths.
+3. Normal unit and browser test commands do not modify the committed visual-history archive.
+
 ## Scope checks
 
 - The implementation follows `specs/mission.md` and `specs/tech-stack.md`.

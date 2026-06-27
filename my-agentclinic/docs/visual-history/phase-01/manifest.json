@@ -1,0 +1,18 @@
+{
+  "phase": "phase-01",
+  "capturedAt": "2026-06-27T00:46:52.536Z",
+  "sourceCommit": "9baa07ddf9ed",
+  "worktreeDirty": true,
+  "captures": [
+    {
+      "route": "/",
+      "viewport": "1280x720",
+      "file": "home-desktop.png"
+    },
+    {
+      "route": "/",
+      "viewport": "320x720",
+      "file": "home-narrow.png"
+    }
+  ]
+}
