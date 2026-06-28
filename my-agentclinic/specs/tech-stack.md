@@ -15,6 +15,19 @@ AgentClinic uses a full-stack Next.js application so the browser interface and s
 
 The persistence technology will be selected when the roadmap reaches persistent data. Until then, domain and service boundaries must avoid coupling the application to a particular database.
 
+## Project structure
+
+- `src/app/` contains Next.js routes, layouts, route boundaries, and route composition.
+- `src/components/` contains reusable, domain-neutral interface and layout components.
+- `src/features/<domain>/` owns domain-specific components, validation, services, actions, and repository interfaces.
+- `src/lib/` contains genuinely cross-cutting infrastructure and utilities, not miscellaneous domain code.
+- Unit and component tests are colocated with the application modules they verify.
+- `test/` contains shared test setup and fixtures; `e2e/` contains browser journeys.
+- `visual-history/` contains curated capture specifications, while `docs/visual-history/` contains the committed captures.
+- `specs/`, `docs/`, and `scripts/` contain product specifications, durable documentation, and development automation.
+
+Application dependencies flow from `src/app` to `src/features` to `src/lib`. Routes and features may consume shared components, but shared components and cross-cutting libraries must not import routes or feature internals. Route-specific code stays colocated with its route until reuse is demonstrated. New directories are created only when a phase needs them; generated output and editor metadata remain uncommitted.
+
 ## Engineering standards
 
 - Validate all data at server boundaries and return actionable errors.
