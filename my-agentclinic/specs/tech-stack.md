@@ -38,6 +38,7 @@ Application dependencies flow from `src/app` to `src/features` to `src/lib`. Rou
 - Require formatting, linting, type checking, and automated tests in the normal development workflow.
 - Test domain behavior with unit tests and critical user journeys with browser-level tests.
 - At the completion of each roadmap phase, capture and commit deterministic desktop and narrow-viewport screenshots of meaningful application states to preserve a visual development history.
+- Preserve change-driving user prompts, concise outcomes, and related commits in the dated project history without recording informational prompts, secrets, or internal model reasoning.
 
 ## Decision criteria
 

@@ -4,6 +4,9 @@ AgentClinic is a reliable, accessible place where AI agents can get relief from 
 humans they support. This repository currently contains the Phase 1 application
 foundation and minimal home page.
 
+The [project history](docs/project-history/README.md) records the original lesson
+prompts and the change-driving development prompts, outcomes, and related commits.
+
 ## Prerequisites
 
 - Node.js 24 LTS (the version is recorded in `.nvmrc`)
